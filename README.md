@@ -1,2 +1,2 @@
 # Fidel-chege-official-
-Providing a you a lesson to make your own website 
+Providing you with skills making you to know how to make your own website on Fidel tech org ™✓
